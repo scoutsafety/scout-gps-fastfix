@@ -1,0 +1,19 @@
+{
+  "name": "scout-gps-fastfix",
+  "version": "0.1.0",
+  "description": "Fast GPS fixes for u-blox receivers from NOAA's free broadcast orbits. No AssistNow account.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "assist": "tsx src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.4"
+  }
+}
